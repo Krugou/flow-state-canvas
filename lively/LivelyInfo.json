@@ -1,0 +1,14 @@
+{
+  "AppVersion": "2.0.7.4",
+  "Title": "Flow State Canvas",
+  "Thumbnail": "thumbnail.png",
+  "Preview": "thumbnail.png",
+  "Desc": "A quiet topographic ring print that accumulates through your day and clears itself overnight.",
+  "Author": "Krugou",
+  "License": "",
+  "Contact": "https://github.com/Krugou/flow-state-canvas",
+  "Type": 1,
+  "FileName": "index.html",
+  "Arguments": "--pause-event true",
+  "IsAbsolutePath": false
+}

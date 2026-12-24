@@ -1,0 +1,75 @@
+{
+  "lineOpacity": {
+    "type": "slider",
+    "text": "Line opacity (%)",
+    "help": "Brightness of the ripples, ink lines and ring print",
+    "min": 5,
+    "max": 100,
+    "step": 1,
+    "value": 55
+  },
+  "persistence": {
+    "type": "slider",
+    "text": "Ripple persistence (seconds)",
+    "help": "How long ripples and ink lines take to settle and fade",
+    "min": 4,
+    "max": 60,
+    "step": 1,
+    "value": 16
+  },
+  "colorScheme": {
+    "type": "dropdown",
+    "text": "Color scheme",
+    "value": 0,
+    "items": [
+      "Monochrome",
+      "Muted slate",
+      "Dim amber"
+    ]
+  },
+  "maxRings": {
+    "type": "slider",
+    "text": "Max ring density",
+    "help": "The most rings that can build up in one place over a day",
+    "min": 6,
+    "max": 48,
+    "step": 1,
+    "value": 24
+  },
+  "resetHour": {
+    "type": "dropdown",
+    "text": "Clear automatically at",
+    "value": 5,
+    "items": [
+      "00:00",
+      "01:00",
+      "02:00",
+      "03:00",
+      "04:00",
+      "05:00",
+      "06:00",
+      "07:00",
+      "08:00",
+      "09:00",
+      "10:00",
+      "11:00",
+      "12:00",
+      "13:00",
+      "14:00",
+      "15:00",
+      "16:00",
+      "17:00",
+      "18:00",
+      "19:00",
+      "20:00",
+      "21:00",
+      "22:00",
+      "23:00"
+    ]
+  },
+  "clearCanvas": {
+    "type": "button",
+    "text": "Clear the canvas now",
+    "value": "Clear"
+  }
+}
